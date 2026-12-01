@@ -34,7 +34,7 @@ void CorTcs34::ligarSensor(){ // Função que liga o sensor1 e desliga e deliga 
 	desligaTodosSensores();		
 	digitalWrite(pinoLiga, HIGH); //Liga o sensor
 
-  delay(4);    // Delay para pode inicializar o sensor (se diminuido ou retirado, o sensor não conseguira inicializar).
+  delay(40);    // Delay para pode inicializar o sensor (se diminuido ou retirado, o sensor não conseguira inicializar).
   tcsCorHardware.begin(); // Método "begin" (começo) da classe do Adafruit. Inicializa o sensor. 
 }
 
